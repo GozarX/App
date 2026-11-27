@@ -1,36 +1,40 @@
+<div align="center">
+
+<a href="https://gozarx.net">
+  <img src="assets/logo.svg" width="84" height="84" alt="GozarX">
+</a>
+
 # GozarX for Android
 
 Official Android releases for [GozarX](https://gozarx.net).
 
-[![Latest Release](https://img.shields.io/github/v/release/GozarX/App?label=Latest&color=2563eb&labelColor=1e293b)](https://github.com/GozarX/App/releases/latest)
-[![Android](https://img.shields.io/badge/Android-7.0%2B-16a34a?labelColor=1e293b)](#download)
-
 <p>
   <a href="https://github.com/GozarX/App/releases/latest/download/GozarX.apk">
-    <img src="https://img.shields.io/badge/Download-GozarX.apk-2563eb?style=for-the-badge&logo=android&logoColor=white&labelColor=1e293b" alt="Download GozarX.apk">
+    <img src="assets/download-apk.svg" width="256" height="58" alt="Download GozarX.apk">
   </a>
 </p>
 
+[![Latest Release](https://img.shields.io/github/v/release/GozarX/App?label=Latest&color=2563eb&labelColor=1e293b)](https://github.com/GozarX/App/releases/latest)
+[![Android](https://img.shields.io/badge/Android-7.0%2B-16a34a?labelColor=1e293b)](#download)
+
 [Website](https://gozarx.net) · [Releases](https://github.com/GozarX/App/releases) · [Verification](#verification) · [فارسی](#fa)
+
+</div>
 
 ---
 
 ## Download
 
-For most Android phones, download the universal APK:
-
-- **[`GozarX.apk`](https://github.com/GozarX/App/releases/latest/download/GozarX.apk)** — Universal build (`arm64-v8a` + `armeabi-v7a`, recommended)
-
-Additional builds and checksums are published on the [latest release page](https://github.com/GozarX/App/releases/latest):
+Most Android phones only need the universal APK ([**`GozarX.apk`**](https://github.com/GozarX/App/releases/latest/download/GozarX.apk)). Direct links for all files in the [latest release](https://github.com/GozarX/App/releases/latest):
 
 | File | Target |
 | --- | --- |
-| **`GozarX.apk`** | All Android phones (64-bit & 32-bit) |
-| `gozarx-arm64-v8a.apk` | 64-bit ARM devices (in-app updates) |
-| `gozarx-armeabi-v7a.apk` | Older 32-bit ARM devices |
-| `gozarx-x86_64.apk` | Emulators & Chromebooks |
-| `SHA256SUMS` | SHA-256 checksums |
-| `latest.json` | Update manifest |
+| [**`GozarX.apk`**](https://github.com/GozarX/App/releases/latest/download/GozarX.apk) | All Android phones — 64-bit & 32-bit (Recommended) |
+| [`gozarx-arm64-v8a.apk`](https://github.com/GozarX/App/releases/latest/download/gozarx-arm64-v8a.apk) | 64-bit ARM devices (in-app updates) |
+| [`gozarx-armeabi-v7a.apk`](https://github.com/GozarX/App/releases/latest/download/gozarx-armeabi-v7a.apk) | Older 32-bit ARM devices |
+| [`gozarx-x86_64.apk`](https://github.com/GozarX/App/releases/latest/download/gozarx-x86_64.apk) | Emulators & Chromebooks |
+| [`SHA256SUMS`](https://github.com/GozarX/App/releases/latest/download/SHA256SUMS) | SHA-256 checksums |
+| [`latest.json`](https://github.com/GozarX/App/releases/latest/download/latest.json) | Update manifest |
 
 ## Installation & Updates
 
@@ -74,7 +78,7 @@ Expected SHA-256 signing certificate fingerprint:
 
 <p>
   <a href="https://github.com/GozarX/App/releases/latest/download/GozarX.apk">
-    <img src="https://img.shields.io/badge/Download-GozarX.apk-2563eb?style=for-the-badge&logo=android&logoColor=white&labelColor=1e293b" alt="دانلود مستقیم GozarX.apk">
+    <img src="assets/download-apk.svg" width="256" height="58" alt="دانلود مستقیم GozarX.apk">
   </a>
 </p>
 
@@ -84,9 +88,9 @@ Expected SHA-256 signing certificate fingerprint:
 
 ### سایر فایل‌های هر انتشار
 
-- **`gozarx-arm64-v8a.apk`** — نسخه ۶۴ بیتی (مورد استفاده در به‌روزرسانی درون‌برنامه‌ای)
-- **`gozarx-armeabi-v7a.apk`** — نسخه ۳۲ بیتی برای گوشی‌های قدیمی‌تر
-- **`gozarx-x86_64.apk`** — برای شبیه‌سازها و کروم‌بوک‌ها
-- **`SHA256SUMS`** و **`latest.json`** — فایل‌های بررسی سلامت و مانیفست به‌روزرسانی
+- [**`gozarx-arm64-v8a.apk`**](https://github.com/GozarX/App/releases/latest/download/gozarx-arm64-v8a.apk) — نسخه ۶۴ بیتی (مورد استفاده در به‌روزرسانی درون‌برنامه‌ای)
+- [**`gozarx-armeabi-v7a.apk`**](https://github.com/GozarX/App/releases/latest/download/gozarx-armeabi-v7a.apk) — نسخه ۳۲ بیتی برای گوشی‌های قدیمی‌تر
+- [**`gozarx-x86_64.apk`**](https://github.com/GozarX/App/releases/latest/download/gozarx-x86_64.apk) — برای شبیه‌سازها و کروم‌بوک‌ها
+- [**`SHA256SUMS`**](https://github.com/GozarX/App/releases/latest/download/SHA256SUMS) و [**`latest.json`**](https://github.com/GozarX/App/releases/latest/download/latest.json) — فایل‌های بررسی سلامت و مانیفست به‌روزرسانی
 
 </div>
