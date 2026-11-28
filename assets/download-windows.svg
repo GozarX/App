@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="58" viewBox="0 0 256 58" fill="none" role="img" aria-label="Download GozarX for Windows — Setup.exe for Windows 10/11 x64">
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="58" viewBox="0 0 256 58" fill="none" role="img" aria-label="Download for Windows — Setup.exe · Windows 10/11 x64">
   <defs>
     <linearGradient id="win-btn-bg" x1="0" y1="0" x2="256" y2="58" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0284C7"/>
-      <stop offset="100%" stop-color="#0369A1"/>
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="255" height="57" rx="12" fill="url(#win-btn-bg)" stroke="#7DD3FC" stroke-opacity="0.35"/>
+  <rect x="0.5" y="0.5" width="255" height="57" rx="12" fill="url(#win-btn-bg)" stroke="#60A5FA" stroke-opacity="0.35"/>
   <rect x="13" y="11" width="36" height="36" rx="9" fill="#FFFFFF" fill-opacity="0.16"/>
   <rect x="22.5" y="20.5" width="7.75" height="7.75" rx="1.2" fill="#FFFFFF"/>
   <rect x="31.75" y="20.5" width="7.75" height="7.75" rx="1.2" fill="#FFFFFF"/>
   <rect x="22.5" y="29.75" width="7.75" height="7.75" rx="1.2" fill="#FFFFFF"/>
   <rect x="31.75" y="29.75" width="7.75" height="7.75" rx="1.2" fill="#FFFFFF"/>
   <text x="61" y="27.5" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" letter-spacing="-0.15">Download for Windows</text>
-  <text x="61" y="43" fill="#E0F2FE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Setup.exe · Windows 10/11 x64</text>
+  <text x="61" y="43" fill="#DBEAFE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Setup.exe · Windows 10/11 x64</text>
 </svg>
